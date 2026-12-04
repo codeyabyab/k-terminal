@@ -1,10 +1,10 @@
-import { useCallback, useEffect, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import * as bin from "./bin";
 import { useTheme } from "./themeProvider";
 
-const ShellContext = React.createContext(null);
+const ShellContext = createContext(null);
 
-export const useShell = () => React.useContext(ShellContext);
+export const useShell = () => useContext(ShellContext);
 
 function shellProvider({ children }) {
   const [init, setInit] = useState(true);
