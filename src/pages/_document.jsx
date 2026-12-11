@@ -1,24 +1,24 @@
-import {Html, Head, Main, NextScript} from "next/document";
+import { Html, Head, Main, NextScript } from "next/document";
 
-function Document() {
+function MyDocument() {
   return (
     <Html lang="en">
       <Head>
-        <meta charSet="utf-8"/>
-        <meta httpEquiv="X-UA-Compatible" content="IE=edge"/>
+        <meta charSet="utf-8" />
+        <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
 
-        <link rel="icon" href="/codeyabyab-logo-1.png"/>
-        <link rel="manifest" href="/manifest.json"/>
+        <link rel="icon" href="/codeyabyab-logo-1.png" />
+        <link rel="manifest" href="/manifest.json" />
 
-        <meta name="description" content="K Terminal V2"/>
+        <meta name="description" content="K Terminal V2" />
       </Head>
 
       <body>
-        <Main/>
-        <NextScript/>
+        <Main />
+        <NextScript />
       </body>
     </Html>
-  )
+  );
 }
 
-export default Document
+export default MyDocument;
