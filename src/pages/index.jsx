@@ -1,13 +1,44 @@
 import Head from "next/head";
 
-function Index() {
+import History from "../components/history/history";
+import { useShell } from "../utils/shellProvider";
+import { useTheme } from "../utils/themeProvider";
+import { useEffect, useRef } from "react";
+
+function Index({ inputRef }) {
+  const { history } = useShell;
+  const { theme } = useTheme;
+
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    if (inputRef.current) {
+      inputRef.current.focus();
+    }
+  }, [history, inputRef]);
+
   return (
     <>
       <Head>
-        <title >K Terminal | Home</title>
+        <title>K Terminal | Home</title>
       </Head>
-      
-      <div>Renovation in Progress</div>
+
+      <div
+        className="overflow-hidden h-full rounded"
+        style={{
+          borderColor: theme.blue,
+          borderWidth: config.border ? 2 : 0,
+          padding: config.border ? 16 : 8,
+        }}
+      >
+        <div ref={containerRef} className="overflow-y-auto h-full">
+          <History history={history} />
+
+          <Input inputRef={inputRef} containerRef={containerRef} />
+        </div>
+      </div>
+
+      {/* <div>Renovation in Progress</div> */}
     </>
   );
 }
