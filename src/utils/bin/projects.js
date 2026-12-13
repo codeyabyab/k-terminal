@@ -1,4 +1,4 @@
-import { getProjects } from "../../api";
+import { getProjects } from "../../api/api";
 
 export const projects = async () => {
   const projects = await getProjects();
