@@ -1,6 +1,6 @@
 import Themes from "../../themes.json";
 import config from "../../config.json";
-import { createContext, useContext, useEffect } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 
 const ThemeContext = createContext(null);
 
