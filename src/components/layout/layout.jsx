@@ -1,3 +1,5 @@
+import { useTheme } from "../../utils/themeProvider";
+
 function layout({ children, onClick }) {
   const { theme } = useTheme();
 
