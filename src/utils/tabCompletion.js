@@ -1,4 +1,4 @@
-import * as bin from "/bin";
+import * as bin from "./bin";
 
 export const handleTabCompletion = (command, setCommand) => {
   const commands = Object.keys(bin).filter((entry) =>
