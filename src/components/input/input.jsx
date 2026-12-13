@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
+
 import ps1 from "../ps1/ps1";
+
+import { useTheme } from "../../utils/themeProvider";
+import { useShell } from "../../utils/shellProvider";
+import { commandExists } from "../../utils/commandExists";
+import { handleTabCompletion } from "../../utils/tabCompletion";
 
 function input({ inputRef, containerRef }) {
   const { theme } = useTheme();
