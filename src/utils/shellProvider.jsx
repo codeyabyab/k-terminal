@@ -29,7 +29,7 @@ function shellProvider({ children }) {
   );
 
   const setCommand = useCallback((command) => {
-    _setCommand([Date.noww(), command].join(" "));
+    _setCommand([Date.now(), command].join(" "));
     setInit(false);
   }, []);
 
