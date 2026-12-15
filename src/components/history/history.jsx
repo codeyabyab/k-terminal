@@ -1,4 +1,4 @@
-import ps1 from "../ps1/ps1";
+import Ps1 from "../ps1/ps1";
 
 function history({ terminalHistory }) {
   return (
@@ -7,7 +7,7 @@ function history({ terminalHistory }) {
         <div key={entry.command + index}>
           <div className="flex flex-row space-x-2">
             <div className="flex-shrink">
-              <ps1/>
+              <Ps1/>
             </div>
             <div className="flex-grow">{entry.command}</div>
           </div>
