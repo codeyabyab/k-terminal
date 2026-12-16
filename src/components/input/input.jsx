@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import ps1 from "../ps1/ps1";
+import Ps1 from "../ps1/ps1";
 
 import { useTheme } from "../../utils/themeProvider";
 import { useShell } from "../../utils/shellProvider";
@@ -12,7 +12,7 @@ function input({ inputRef, containerRef }) {
   const [value, setValue] = useState("");
   const {
     setCommand,
-    terminalHistory,
+    history,
     lastCommandIndex,
     setHistory,
     setLastCommandIndex,
@@ -21,10 +21,10 @@ function input({ inputRef, containerRef }) {
 
   useEffect(() => {
     containerRef.current.scrollTo(0, containerRef.current.scrollHeight);
-  }, [terminalHistory, containerRef]);
+  }, [history, containerRef]);
 
   const onSubmit = async (event) => {
-    const commands = terminalHistory
+    const commands = history
       .map(({ command }) => command)
       .filter((value) => value);
 
@@ -88,7 +88,7 @@ function input({ inputRef, containerRef }) {
     <>
       <div className="flex flex-row space-x-2">
         <label htmlFor="prompt" className="flex-shrink">
-          <ps1 />
+          <Ps1 />
         </label>
 
         <input
