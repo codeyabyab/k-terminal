@@ -4,7 +4,7 @@ import * as bin from "./index";
 export const help = async () => {
   const commands = Object.keys(bin).sort().join(", ");
 
-  return `Available commands: \n${commands} \n\n[tab] \t trigger completion. \n[ctrl+1] clear terminal. \n[ctrl+c] cancel command`;
+  return `Available commands:\n${commands}\n\n[tab]\ttrigger completion.\n[ctrl+1] clear terminal.\n[ctrl+c] cancel command`;
 };
 
 export const whoami = async () => {
@@ -17,7 +17,7 @@ export const date = async () => {
 
 export const repo = async () => {
   setTimeout(function () {
-    window.open("https://github.com/codeyabyab/k-terminal");
+    window.open("https://github.com/codeyabyab/k-terminal", "_blank");
   }, 1000);
 
   return "Opening source repository...";
