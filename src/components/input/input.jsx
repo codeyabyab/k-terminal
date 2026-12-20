@@ -47,9 +47,9 @@ function input({ inputRef, containerRef }) {
 
     if (event.key === "Enter" || event.code === "13") {
       event.preventDefault();
-      setValue("");
-      setHistory(value);
       setLastCommandIndex(0);
+      setCommand(value);
+      setValue("");
     }
 
     if (event.key === "ArrowUp") {
@@ -72,7 +72,7 @@ function input({ inputRef, containerRef }) {
         return;
       }
 
-      const index = lastCommandIndex + 1;
+      const index = lastCommandIndex - 1;
 
       if (index > 0) {
         setLastCommandIndex(index);
