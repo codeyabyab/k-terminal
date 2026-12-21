@@ -34,7 +34,7 @@ function themeProvider({ children }) {
     if (index !== -1) {
       setThemeState(Themes[index]);
     }
-  });
+  }, []);
 
   return (
     <ThemeContext.Provider value={{ theme, setTheme }}>
