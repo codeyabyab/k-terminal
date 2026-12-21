@@ -18,7 +18,7 @@ function MyApp({ Component, pageProps }) {
 
   useEffect(() => {
     localStorage.setItem("visitedAt", new Date().toString());
-  });
+  }, []);
 
   return (
     <ThemeProvider>
