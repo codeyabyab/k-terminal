@@ -5,7 +5,7 @@
     "red": "#ef4444",
     "green": "#10b981",
     "yellow": "#f59e0b",
-    "blue": "#38bdf8",
+    "blue": "#0ea5e9",
     "purple": "#8b5cf6",
     "cyan": "#06b6d4",
     "white": "#e2e8f0",
@@ -19,6 +19,6 @@
     "brightWhite": "#ffffff",
     "foreground": "#93c5fd",
     "background": "#071022",
-    "cursorColor": "#38bdf8"
+    "cursorColor": "#0ea5e9"
   }
 ]
