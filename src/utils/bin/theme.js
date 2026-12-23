@@ -22,19 +22,19 @@ export const theme = async (args = [], setTheme) => {
 
       return `Available themes: \n ${themeNames}`;
     }
-    case "set":
-      {
-        const selectedTheme = args[1];
-        if (!selectedTheme) {
-          return "Please provide a theme name. Example: theme set Gruvbox";
-        }
-        if (typeof setTheme !== "function") {
-          return "Theme function not available or non-existent";
-        }
+    case "set": {
+      const selectedTheme = args[1];
+      if (!selectedTheme) {
+        return "Please provide a theme name. Example: theme set Gruvbox";
+      }
+      if (typeof setTheme !== "function") {
+        return "Theme function not available or non-existent";
       }
 
       const resultMessage = setTheme(selectedTheme);
       return <pre>{resultMessage}</pre>;
+    }
+
     default:
       return helpText;
   }
