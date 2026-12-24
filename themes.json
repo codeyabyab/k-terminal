@@ -1,6 +1,6 @@
 [
   {
-    "name": "KSkyDark",
+    "name": "wewDark",
     "black": "#0b1220",
     "red": "#ef4444",
     "green": "#10b981",
@@ -20,5 +20,27 @@
     "foreground": "#93c5fd",
     "background": "#071022",
     "cursorColor": "#0ea5e9"
-  }
+  },
+  {
+  "name": "wewMatrix",
+  "black": "#0a0f0a",
+  "red": "#d9534f",
+  "green": "#00c853",
+  "yellow": "#b5d437",
+  "blue": "#1f9e8a",
+  "purple": "#6fae7a",
+  "cyan": "#2ee6a6",
+  "white": "#b8e6c1",
+  "brightBlack": "#2f6b45",
+  "brightRed": "#ff6e67",
+  "brightGreen": "#00ff41",
+  "brightYellow": "#dcff5c",
+  "brightBlue": "#4fd6be",
+  "brightPurple": "#a3d9a5",
+  "brightCyan": "#7dffcf",
+  "brightWhite": "#e8ffe8",
+  "foreground": "#33e066",
+  "background": "#020804",
+  "cursorColor": "#00ff41"
+}
 ]
