@@ -7,7 +7,7 @@ function MyDocument() {
         <meta charSet="utf-8" />
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
 
-        <link rel="icon" href="/codeyabyab-logo-1.png" />
+        <link rel="icon" href="/codeyabyab-logo-1.webp" />
         <link rel="manifest" href="/manifest.json" />
 
         <meta name="description" content="K Terminal V2" />
