@@ -1,21 +1,32 @@
-import axios from "axios";
 import config from "../../config.json";
 
+const request = async (url) => {
+  const res = await fetch(url);
+
+  if (!res.ok) {
+    throw new Error(`Request failed: ${res.status}`);
+  }
+
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return text;
+  }
+};
+
 export const getProjects = async () => {
-  const { data } = await axios.get(
-    `https://api.github.com/users/${config.social.github}/repos`,
-  );
-  return data
+  request(`https://api.github.com/users/${config.social.github}/repos`);
 };
 
 export const getBio = async () => {
-  const { data } = await axios.get(config.bioUrl);
-  return data;
+  request(config.bioUrl)
 };
 
 export const getQuote = async () => {
-  const { data } = await axios.get("https://api.quotable.io/random");
+  const { data } = await request("https://api.quotable.io/random");
   return {
     quote: `"${data.content}" - ${data.author}`,
   };
+
 };
