@@ -64,5 +64,27 @@
     "foreground": "#f1ead9",
     "background": "#08140e",
     "cursorColor": "#ff5a5f"
+  },
+  {
+    "name": "wewHalloween",
+    "black": "#1a1221",
+    "red": "#e5383b",
+    "green": "#7cb518",
+    "yellow": "#ff8c1a",
+    "blue": "#6a7fdb",
+    "purple": "#9d4edd",
+    "cyan": "#3fbfad",
+    "white": "#e6dccf",
+    "brightBlack": "#6b5b7b",
+    "brightRed": "#ff6b6b",
+    "brightGreen": "#a7e22e",
+    "brightYellow": "#ffb627",
+    "brightBlue": "#9db0ff",
+    "brightPurple": "#c77dff",
+    "brightCyan": "#74e8d6",
+    "brightWhite": "#fff8ee",
+    "foreground": "#f2e3c9",
+    "background": "#120a18",
+    "cursorColor": "#ff7b00"
   }
 ]
