@@ -41,8 +41,6 @@ function Index({ inputRef }) {
           <Input inputRef={inputRef} containerRef={containerRef} />
         </div>
       </div>
-
-      {/* <div>Renovation in Progress</div> */}
     </>
   );
 }
