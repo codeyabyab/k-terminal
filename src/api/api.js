@@ -16,11 +16,11 @@ const request = async (url) => {
 };
 
 export const getProjects = async () => {
-  request(`https://api.github.com/users/${config.social.github}/repos`);
+  return request(`https://api.github.com/users/${config.social.github}/repos`);
 };
 
 export const getBio = async () => {
-  request(config.bioUrl)
+  return request(config.bioUrl)
 };
 
 export const getQuote = async () => {
@@ -28,5 +28,4 @@ export const getQuote = async () => {
   return {
     quote: `"${data.content}" - ${data.author}`,
   };
-
 };
