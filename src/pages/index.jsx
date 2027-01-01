@@ -3,8 +3,8 @@ import Head from "next/head";
 import History from "../components/history/history";
 import Input from "../components/input/input"
 
-import { useShell } from "../utils/shellProvider";
-import { useTheme } from "../utils/themeProvider";
+import { useShell } from "../utils/ShellProvider";
+import { useTheme } from "../utils/ThemeProvider";
 import { useEffect, useRef } from "react";
 
 import config from "../../config.json"
