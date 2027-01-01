@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 
 import Ps1 from "../ps1/ps1";
 
-import { useTheme } from "../../utils/themeProvider";
-import { useShell } from "../../utils/shellProvider";
+import { useTheme } from "../../utils/ThemeProvider";
+import { useShell } from "../../utils/ShellProvider";
 import { commandExists } from "../../utils/commandExists";
 import { handleTabCompletion } from "../../utils/tabCompletion";
 
