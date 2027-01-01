@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import { useTheme } from "../../utils/themeProvider";
+import { useTheme } from "../../utils/ThemeProvider";
 
 function ps1() {
   const [hostname, setHostname] = useState("");
