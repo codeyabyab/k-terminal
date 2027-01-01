@@ -4,8 +4,8 @@ import { useEffect, useRef } from "react";
 import "../styles/tailwind.css";
 
 import Layout from "../components/layout/layout"
-import ShellProvider from "../utils/shellProvider";
-import ThemeProvider from "../utils/themeProvider";
+import ShellProvider from "../utils/ShellProvider";
+import ThemeProvider from "../utils/ThemeProvider";
 
 function MyApp({ Component, pageProps }) {
   const inputRef = useRef(null);
