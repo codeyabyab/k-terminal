@@ -6,7 +6,7 @@ const ThemeContext = createContext(null);
 
 export const useTheme = () => useContext(ThemeContext);
 
-function themeProvider({ children }) {
+function ThemeProvider({ children }) {
   const [theme, setThemeState] = useState(Themes[0]);
 
   const setTheme = (name) => {
@@ -43,4 +43,4 @@ function themeProvider({ children }) {
   );
 }
 
-export default themeProvider;
+export default ThemeProvider;
