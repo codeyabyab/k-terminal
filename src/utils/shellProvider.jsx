@@ -1,12 +1,12 @@
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import * as bin from "./bin";
-import { useTheme } from "./themeProvider";
+import { useTheme } from "./ThemeProvider";
 
 const ShellContext = createContext(null);
 
 export const useShell = () => useContext(ShellContext);
 
-function shellProvider({ children }) {
+function ShellProvider({ children }) {
   const [init, setInit] = useState(true);
   const [history, _setHistory] = useState([]);
   const [command, _setCommand] = useState("");
@@ -99,4 +99,4 @@ function shellProvider({ children }) {
   );
 }
 
-export default shellProvider;
+export default ShellProvider;
